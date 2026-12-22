@@ -1,6 +1,4 @@
-# This is a basic workflow that is manually triggered
-
-name: .github/workflows/build-apk.yml
+name: Build STREETLAB APK ARM64
 
 on:
   workflow_dispatch:
